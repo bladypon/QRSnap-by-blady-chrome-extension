@@ -6,8 +6,8 @@ QRSnap is a lightweight Manifest V3 Chrome extension for capturing and decoding 
 
 - **Screen region capture (`Alt+Shift+Q`)**: Triggers an on-page selection overlay so you can drag a box around any QR code and cancel with `Esc`.
 - **Image file scanning**: Decode QR codes from uploaded image files inside the extension popup.
-- **Safe auto-open toggle**: Optionally opens decoded `http`/`https` URLs in a new tab while keeping non-HTTP text safely in history.
-- **Local scan history**: Persists scanned links and text entries in `chrome.storage.local` with live search, copy-to-clipboard, individual deletion, and bulk clear confirmation[cite: 1, 5, 6, 11].
+- **Safe auto-open toggle**: Optionally opens decoded URLs in a new tab while keeping non-HTTP text safely in history.
+- **Local scan history**: Persists scanned links and text entries in `chrome.storage.local` with live search, copy-to-clipboard, individual deletion, and bulk clear confirmation.
 - **Multi-language UI**: Ships with `pl`, `en`, and `ru` strings (defaulting to `pl` via `QRSNAP_DEFAULT_LANG`).
 - **Local decoding**: Uses a bundled `jsQR` library rather than external decoding APIs.
 
