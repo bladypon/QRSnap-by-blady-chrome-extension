@@ -15,6 +15,14 @@ QRSnap is a lightweight Manifest V3 Chrome extension for capturing and decoding 
 
 <img width="435" height="511" alt="Zrzut ekranu 2026-12-27 155220" src="https://github.com/user-attachments/assets/706586de-3e9f-467f-a923-876ce173728c" />
 
+## Installation
+
+1. Download the latest release archive (`.zip`) from the [Releases](https://github.com) page and unpack it into a permanent folder.
+2. Open Google Chrome and navigate to `chrome://extensions`.
+3. Enable **Developer mode** using the toggle in the top-right corner.
+4. Click **Load unpacked** and select the extracted folder containing the `manifest.json` file.
+5. Pin **QRSnap** to your browser toolbar for quick access (or use the `Alt+Shift+Q` shortcut).
+
 ## Project Structure
 
 ```text
@@ -33,6 +41,10 @@ QRSnap is a lightweight Manifest V3 Chrome extension for capturing and decoding 
     ├── icon16.png
     ├── icon48.png
     └── icon128.png  
+
+
+
+    
     
 
 
