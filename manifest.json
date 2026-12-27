@@ -1,0 +1,37 @@
+{
+  "manifest_version": 3,
+  "name": "QR Scanner by blady",
+  "version": "1.0.0",
+  "description": "Odczytuj kody QR przez zaznaczenie wycinka ekranu. Otwiera link w nowej karcie, obsługuje PL/EN/RU i zapisuje historię.",
+  "permissions": [
+    "activeTab",
+    "tabs",
+    "storage",
+    "scripting"
+  ],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "QRSnap by blady",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    }
+  },
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "background": {
+    "service_worker": "background.js"
+  },
+  "commands": {
+    "scan-qr-area": {
+      "suggested_key": {
+        "default": "Alt+Shift+Q"
+      },
+      "description": "Select a screen region to scan a QR code"
+    }
+  }
+}

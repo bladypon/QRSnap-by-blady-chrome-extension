@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="pl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>QRSnap by blady</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <main class="shell">
+      <header class="header">
+        <div class="brand">
+          <span class="brand-name">QRSnap by blady</span>
+        </div>
+        <div class="lang-switch" role="group" aria-label="Language">
+          <button type="button" class="lang-btn" data-lang="pl">PL</button>
+          <button type="button" class="lang-btn" data-lang="en">EN</button>
+          <button type="button" class="lang-btn" data-lang="ru">RU</button>
+        </div>
+      </header>
+
+      <p class="tagline" id="tagline"></p>
+
+      <div class="actions">
+        <button type="button" id="scanBtn" class="btn-primary"></button>
+        <label for="uploadInput" id="uploadLabel" class="btn-secondary"></label>
+        <input id="uploadInput" type="file" accept="image/*" hidden />
+      </div>
+
+      <p class="status-msg" id="statusMsg" hidden></p>
+
+      <label class="toggle-row">
+        <span class="toggle-text">
+          <span id="autoOpenLabel" class="toggle-title"></span>
+          <span id="autoOpenHint" class="toggle-hint"></span>
+        </span>
+        <input type="checkbox" id="autoOpenToggle" />
+      </label>
+
+      <section class="history">
+        <div class="history-head">
+          <h2 id="historyTitle"></h2>
+          <div id="clearControls">
+            <button type="button" id="clearBtn" class="link-btn"></button>
+          </div>
+        </div>
+
+        <input
+          type="search"
+          id="searchInput"
+          class="search-input"
+          autocomplete="off"
+        />
+
+        <ul id="historyList" class="history-list"></ul>
+        <p id="emptyState" class="empty-state" hidden></p>
+      </section>
+
+      <footer class="footer">
+        <span id="shortcutLabel"></span>
+      </footer>
+    </main>
+
+    <script src="lib/jsQR.js"></script>
+    <script src="i18n.js"></script>
+    <script src="popup.js"></script>
+  </body>
+</html>
