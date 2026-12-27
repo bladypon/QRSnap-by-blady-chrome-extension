@@ -28,4 +28,5 @@ QRSnap is a lightweight Manifest V3 Chrome extension for capturing and decoding 
 └── icons/
     ├── icon16.png
     ├── icon48.png
-    └── icon128.png<img width="440" height="512" alt="Zrzut ekranu 2026-12-27 151049" src="https://github.com/user-attachments/assets/9205d985-039f-4d77-98e4-67c901746a72" />
+    └── icon128.png
+<img width="440" height="512" alt="Zrzut ekranu 2026-12-27 151049" src="https://github.com/user-attachments/assets/bff8024b-5b5a-4728-a13e-24918bb15d18" />
