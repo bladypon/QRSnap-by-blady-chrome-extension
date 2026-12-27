@@ -1,6 +1,6 @@
 # QRSnap — Chrome Extension
 
-QRSnap is a lightweight Manifest V3 Chrome extension for capturing and decoding QR codes directly from the active browser tab or from an image file[cite: 1, 2, 3, 5, 6, 11]. It supports optional automatic opening of safe `http`/`https` links, local scan history with search, and built-in UI localization in Polish, English, and Russian[cite: 1, 5, 6, 11].
+QRSnap is a lightweight Manifest V3 Chrome extension for capturing and decoding QR codes directly from the active browser tab or from an image file. It supports optional automatic opening of safe `http`/`https` links, local scan history with search, and built-in UI localization in Polish, English, and Russian.
 
 ## Features
 
@@ -8,8 +8,8 @@ QRSnap is a lightweight Manifest V3 Chrome extension for capturing and decoding 
 - **Image file scanning**: Decode QR codes from uploaded image files inside the extension popup.
 - **Safe auto-open toggle**: Optionally opens decoded `http`/`https` URLs in a new tab while keeping non-HTTP text safely in history[cite: 1, 5, 6, 11].
 - **Local scan history**: Persists scanned links and text entries in `chrome.storage.local` with live search, copy-to-clipboard, individual deletion, and bulk clear confirmation[cite: 1, 5, 6, 11].
-- **Multi-language UI (`i18n`)**: Ships with `pl`, `en`, and `ru` strings (defaulting to `pl` via `QRSNAP_DEFAULT_LANG`).
-- **Local decoding**: Uses a bundled `jsQR` library rather than external decoding APIs[cite: 1, 5, 6, 7, 10].
+- **Multi-language UI**: Ships with `pl`, `en`, and `ru` strings (defaulting to `pl` via `QRSNAP_DEFAULT_LANG`).
+- **Local decoding**: Uses a bundled `jsQR` library rather than external decoding APIs.
 
 ## Project Structure
 
