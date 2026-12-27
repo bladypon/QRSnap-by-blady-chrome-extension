@@ -17,7 +17,7 @@ QRSnap is a lightweight Manifest V3 Chrome extension for capturing and decoding 
 
 ## Installation
 
-1. Download the latest release archive (`.zip`) from the [Releases](https://github.com) page and unpack it into a permanent folder.
+1. Download the latest release archive (`.zip`) from the [Releases](https://github.com/bladypon/QRSnap-by-blady-chrome-extension/releases) page and unpack it into a permanent folder.
 2. Open Google Chrome and navigate to `chrome://extensions`.
 3. Enable **Developer mode** using the toggle in the top-right corner.
 4. Click **Load unpacked** and select the extracted folder containing the `manifest.json` file.
